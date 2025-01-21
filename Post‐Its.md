@@ -1,1 +1,0 @@
-Here are the different notes that have been created, they are not for reference into the documentation but rather to be used as a storage for ideas and notes.
